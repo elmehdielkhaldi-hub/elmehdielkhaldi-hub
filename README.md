@@ -104,3 +104,11 @@ Bachelor’s in Computer Application Development Engineering · 2025
 ---
 
 <p align="center">Arabic · French · English &nbsp; | &nbsp; <a href="https://www.linkedin.com/in/el-mehdi-el-khaldi-1a62a91b7/">Get in touch on LinkedIn</a></p>
+
+<p align="center">
+  <img src="./contribution-snake.svg" width="100%" alt="Snake following my GitHub contributions from December 2025 to December 2026">
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=elmehdielkhaldi-hub&amp;label=Profile%20views&amp;color=167d89&amp;style=flat-square" alt="Profile views">
+</p>
