@@ -1,19 +1,21 @@
-<h1 align="center">El Mehdi El Khaldi</h1>
-
 <p align="center">
-  <strong>Cloud Infrastructure &nbsp;•&nbsp; DevSecOps &nbsp;•&nbsp; Security Automation</strong><br>
-  Master’s student in IT Security &amp; Big Data at FST Tangier · Morocco
+  <img src="./profile-banner.svg" width="100%" alt="El Mehdi El Khaldi · Cloud Infrastructure, DevSecOps and Security Automation · Tangier, Morocco">
 </p>
 
 <p align="center">
-  <a href="#selected-work">Selected work</a> &nbsp; · &nbsp;
-  <a href="#public-projects">Public projects</a> &nbsp; · &nbsp;
-  <a href="#toolbox">Toolbox</a>
+  <strong>Master’s student in IT Security &amp; Big Data at FST Tangier</strong>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/el-mehdi-el-khaldi-1a62a91b7/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge"></a>
+  <a href="https://github.com/elmehdielkhaldi-hub?tab=repositories"><img alt="Explore repositories" src="https://img.shields.io/badge/Repositories-142B42?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+</p>
+
+<p align="center">
+  <a href="#selected-work">Experience</a> · <a href="#ctf">CTFs</a> · <a href="#public-projects">Projects</a> · <a href="#toolbox">Tools</a> · <a href="#education">Education</a>
 </p>
 
 I build tools that help developers set up environments faster and help security analysts decide which alerts to investigate first. My current focus is **CyberSOC AI**, where I’m exploring how to connect Wazuh alerts to relevant threat intelligence while keeping analysts in control of investigation decisions.
-
-Outside the lab, I compete in capture the flag events with **ANTISITBD** and take part in cybersecurity workshops with **CyberForce**.
 
 <a id="selected-work"></a>
 ## ⚡ Selected work
@@ -26,6 +28,22 @@ I built a platform that brings Wazuh alerts into one place for triage. It automa
 
 **Cloud infrastructure · OpenStack lab**  
 I deployed a private cloud with DevStack, provisioned virtual machines with Terraform and automated monitoring with Python.
+
+**Full-stack development · Smart Automation Technologie**  
+I built features for a B2B tourism marketplace and integrated a LangChain assistant that retrieves answers from the platform’s business data.
+
+<a id="ctf"></a>
+
+## 🚩 CTFs & community
+
+I compete with **ANTISITBD** and take part in cybersecurity workshops with **CyberForce**. I’m also a member of **IT Geeks** at FST Tangier.
+
+| SecDojo competition | Date | Team points | Labs completed by team |
+| :--- | :--- | ---: | ---: |
+| HackShield Graduate Hackathon · DevOps Qualifiers | Dec 2026 | 1,336 | 9 |
+| Morocco Academia Cyber Competition · Final | Mar 2026 | 299 | 3 |
+
+In cloud security challenges, I’m particularly interested in how Kubernetes permissions, infrastructure state and deployment pipelines affect access to sensitive data.
 
 <a id="public-projects"></a>
 ## 🗂️ Public projects
@@ -67,7 +85,22 @@ I deployed a private cloud with DevStack, provisioned virtual machines with Terr
   <img alt="Redis" height="26" src="https://img.shields.io/badge/Redis-514586?style=for-the-badge&amp;logo=redis&amp;logoColor=white">
   <img alt="Neo4j" height="26" src="https://img.shields.io/badge/Neo4j-514586?style=for-the-badge&amp;logo=neo4j&amp;logoColor=white">
 </p>
+<a id="education"></a>
+
+## 🎓 Education & certifications
+
+**Faculty of Sciences and Techniques of Tangier**  
+Master’s in IT Security & Big Data · 2025–present  
+Bachelor’s in Computer Application Development Engineering · 2025
+
+| Provider | Credentials |
+| :--- | :--- |
+| Cisco | Introduction to Cybersecurity · Networking Basics |
+| NVIDIA | Fundamentals of Deep Learning |
+| 365 Data Science | SQL |
+
+**Currently learning** · Kubernetes security, infrastructure as code and hybrid retrieval for security investigations.
 
 ---
 
-<p align="center">📍 Tangier, Morocco &nbsp; · &nbsp; Arabic · French · English</p>
+<p align="center">Arabic · French · English &nbsp; | &nbsp; <a href="https://www.linkedin.com/in/el-mehdi-el-khaldi-1a62a91b7/">Get in touch on LinkedIn</a></p>
