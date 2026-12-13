@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 226" width="960" height="226" role="img" aria-labelledby="label">
+<title id="label">El Mehdi El Khaldi — Cloud Infrastructure, DevSecOps and Security Automation</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#091626"/><stop offset="1" stop-color="#102c49"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#5eaaff"/><stop offset="1" stop-color="#57ecd4"/></linearGradient>
+  <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#81c9ff" opacity=".2"/></pattern>
+  <path id="route" d="M604 114h59l34-34h74l34 34h99M637 167h44l34-34h63l34 34h69M659 43h34l32 32m83 1 33-33h42"/>
+  <style>@media (prefers-reduced-motion:no-preference){.pulse{animation:flow 6s linear infinite}@keyframes flow{to{stroke-dashoffset:-320}}}</style>
+</defs>
+<rect width="960" height="226" rx="18" fill="url(#bg)"/>
+<rect x="578" width="382" height="226" rx="18" fill="url(#dots)"/>
+<g font-family="system-ui,Segoe UI,sans-serif">
+  <text x="44" y="51" font-size="14" letter-spacing="3" font-weight="700" fill="#6ee7d7">TANGIER  /  MOROCCO</text>
+  <text x="41" y="115" fill="#f4f9ff" font-size="53" font-weight="700" letter-spacing="-1.5">El Mehdi El Khaldi</text>
+  <text x="44" y="158" fill="#c3dcf7" font-size="19">Cloud Infrastructure · DevSecOps · Security Automation</text>
+</g>
+<rect x="44" y="186" width="88" height="4" rx="2" fill="url(#accent)"/>
+<g fill="none" stroke-width="2"><use href="#route" stroke="#31628b"/><use href="#route" stroke="#6ee7db" class="pulse" stroke-dasharray="16 144"/></g>
+<g fill="#0d2239" stroke="#70cdf5" stroke-width="2"><circle cx="604" cy="114" r="5"/><circle cx="904" cy="114" r="5"/><circle cx="637" cy="167" r="5"/><circle cx="881" cy="167" r="5"/><circle cx="659" cy="43" r="5"/><circle cx="883" cy="43" r="5"/></g>
+<path d="M751 35Q778 53 811 56v50q0 53-60 86-60-33-60-86V56q33-3 60-21Z" fill="#0c2036" stroke="url(#accent)" stroke-width="3.5"/>
+<g stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M730 124a16 16 0 0 1-2-32 24 24 0 0 1 46 4 14 14 0 0 1-1 28Z"/>
+<path d="m739 140 9 9 17-18"/>
+</g></svg>
